@@ -1,0 +1,6 @@
+projectKey=hello-world
+serverUrl=http://localhost:9000
+serverVersion=25.7.0.110598
+dashboardUrl=http://localhost:9000/dashboard?id=hello-world
+ceTaskId=62d9133e-205c-4c82-8aa8-67b3761c8ba6
+ceTaskUrl=http://localhost:9000/api/ce/task?id=62d9133e-205c-4c82-8aa8-67b3761c8ba6
